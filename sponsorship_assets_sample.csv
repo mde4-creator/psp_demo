@@ -1,0 +1,26 @@
+asset_id,property,league,asset_type,market_tier,season,term_years,exclusivity_level,impressions_m,paid_media_equiv_usd,rights_fee_usd,activation_min_usd,category,notes
+A001,Metro City FC,MLS,Jersey Patch,11-25,2025,3,Full,78,1900000,2400000,400000,Financial Services,Mid-tier market with strong social
+A002,Metro City FC,MLS,LED Signage,11-25,2025,2,None,65,1400000,900000,150000,Beverage,Lower fee but high delivery
+A003,River State Bears,NFL,Jersey Patch,Top 10,2025,4,Full,410,12500000,16500000,2000000,Financial Services,National broadcast heavy
+A004,River State Bears,NFL,Presenting Sponsor,Top 10,2025,3,Full,520,15800000,21000000,3000000,Automotive,Includes hospitality and digital
+A005,Lakeview Hoops,NBA,Jersey Patch,Top 10,2024,3,Full,260,8200000,9800000,1200000,Insurance,High fan engagement
+A006,Lakeview Hoops,NBA,In-Arena Signage,Top 10,2024,2,None,180,4200000,2600000,500000,Consumer Tech,Strong local impressions
+A007,Capitol United,NWSL,Kit Sponsor,Top 10,2025,2,Full,42,900000,1200000,250000,Healthcare,Growth property
+A008,Desert Suns,NHL,Jersey Patch,26+,2025,3,Full,96,2100000,2500000,350000,Beverage,"Smaller market, loyal base"
+A009,Bay City Giants,MLB,Outfield Wall Signage,Top 10,2025,3,None,230,5200000,3400000,650000,Beer,Large attendance driver
+A010,Bay City Giants,MLB,Naming Rights,Top 10,2025,10,Full,650,18000000,24000000,0,Telecom,Long-term stadium deal
+A011,North Valley Knights,NCAA,Presenting Sponsor,26+,2024,2,Partial,55,700000,650000,100000,Local Retail,Regional exposure
+A012,North Valley Knights,NCAA,Social Series,26+,2025,1,None,18,240000,160000,25000,Consumer Tech,Digital-first package
+A013,Harbor City FC,MLS,Naming Rights,Top 10,2024,7,Full,310,9800000,12000000,0,Financial Services,New stadium naming
+A014,Harbor City FC,MLS,Presenting Sponsor,Top 10,2025,3,Full,260,7500000,8600000,900000,Airline,Big broadcast window
+A015,Summit City Hoops,NBA,Presenting Sponsor,11-25,2025,3,Partial,195,5600000,6200000,700000,Automotive,Includes community programs
+A016,Summit City Hoops,NBA,Social Series,11-25,2025,1,None,35,540000,320000,50000,Streaming,Short-term digital
+A017,Coastal United,NFL,LED Signage,11-25,2024,2,None,220,6100000,3100000,450000,Consumer Tech,High TV visible rotations
+A018,Coastal United,NFL,Presenting Sponsor,11-25,2025,3,Full,360,10400000,12800000,1800000,Insurance,Includes content + hospitality
+A019,Prairie Ice,NHL,In-Arena Signage,26+,2024,2,None,72,1200000,800000,120000,Healthcare,Value deal
+A020,Capital City Giants,MLB,Jersey Patch,Top 10,2024,3,Full,280,6900000,8200000,900000,Financial Services,Strong national games
+A021,Capital City Giants,MLB,Social Series,Top 10,2025,1,None,44,820000,520000,75000,Consumer Tech,Always-on content cadence
+A022,Seaside FC,MLS,Jersey Patch,26+,2024,2,Partial,54,1100000,1300000,250000,Beverage,Smaller market with strong local
+A023,Mountain Bears,NCAA,Naming Rights,26+,2025,8,Full,120,2100000,3200000,0,Telecom,Arena naming mid-size
+A024,Metro City FC,MLS,Presenting Sponsor,11-25,2024,2,Full,140,3400000,4100000,600000,Automotive,Includes digital + signage
+A025,Lakeview Hoops,NBA,Naming Rights,Top 10,2025,12,Full,720,22000000,29000000,0,Financial Services,Iconic franchise
